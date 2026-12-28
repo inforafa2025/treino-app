@@ -1,0 +1,104 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#b9fa67">
+<meta name="robots" content="noindex">
+<title>TREINO RM</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-192.png">
+<style>
+  /* TREINO app 2.1.0 - casca instalavel. Nao guarda dados de treino: so abre o Web App. */
+  :root{--verde:#b9fa67;--ink:#142117;--med:#3d5a2c}
+  *{box-sizing:border-box}
+  [hidden]{display:none!important}
+  html,body{margin:0;height:100%;background:var(--verde);color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-font-smoothing:antialiased;overflow:hidden}
+  iframe{position:fixed;inset:0;width:100%;height:100%;border:0;display:none;background:#0a100e}
+  .tela{position:fixed;inset:0;display:none;background:var(--verde);overflow:auto}
+  .tela.on{display:flex;flex-direction:column;justify-content:space-between}
+  .arte{flex:1 1 auto;min-height:150px;position:relative;overflow:hidden}
+  .big{position:absolute;left:50%;top:50%;height:min(170vw,150%);max-height:900px;aspect-ratio:1;transform:translate(-50%,-48%)}
+  .pe{flex:none;width:100%;max-width:460px;margin:0 auto;padding:0 28px calc(44px + env(safe-area-inset-bottom))}
+  h1{margin:0;font-size:38px;font-weight:800;letter-spacing:-1.5px;white-space:nowrap}
+  h2{margin:0;font-size:26px;font-weight:800;letter-spacing:-.6px;line-height:1.15}
+  p{margin:8px 0 0;color:var(--med);font-size:16px;line-height:1.45}
+  .barra{height:7px;border-radius:9px;background:#93cf49;margin-top:18px;overflow:hidden}
+  .barra b{display:block;height:100%;width:40%;border-radius:9px;background:var(--ink);animation:vai 1.3s ease-in-out infinite alternate}
+  @keyframes vai{to{transform:translateX(150%)}}
+  @media(prefers-reduced-motion:reduce){.barra b{animation:none;width:100%}}
+  .bt{display:block;width:100%;min-height:54px;margin-top:12px;border:0;border-radius:16px;font:inherit;font-weight:750;font-size:17px;line-height:54px;text-align:center;color:var(--verde);background:var(--ink);cursor:pointer;text-decoration:none}
+  .bt.s{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+  .dica{color:var(--ink);font-weight:550}
+</style>
+</head>
+<body>
+<iframe id="treino" title="TREINO RM"></iframe>
+
+<div class="tela" id="abrindo"><div class="arte"><svg class="big" viewBox="0 0 512 512" aria-hidden="true"><g transform="translate(256 256) rotate(-32) scale(1)"><rect x="-70" y="-15" width="140" height="30" rx="6" fill="#142117"/><rect x="64" y="-92" width="46" height="184" rx="16" fill="#142117"/><rect x="118" y="-62" width="38" height="124" rx="14" fill="#31502c"/><rect x="156" y="-15" width="22" height="30" rx="8" fill="#142117"/><rect x="-110" y="-92" width="46" height="184" rx="16" fill="#142117"/><rect x="-156" y="-62" width="38" height="124" rx="14" fill="#31502c"/><rect x="-178" y="-15" width="22" height="30" rx="8" fill="#142117"/></g></svg></div><div class="pe"><h1>/// TREINO RM</h1><p>Abrindo…</p><div class="barra"><b></b></div></div></div>
+
+<div class="tela" id="instalar"><div class="arte"><svg class="big" viewBox="0 0 512 512" aria-hidden="true"><g transform="translate(256 256) rotate(-32) scale(1)"><rect x="-70" y="-15" width="140" height="30" rx="6" fill="#142117"/><rect x="64" y="-92" width="46" height="184" rx="16" fill="#142117"/><rect x="118" y="-62" width="38" height="124" rx="14" fill="#31502c"/><rect x="156" y="-15" width="22" height="30" rx="8" fill="#142117"/><rect x="-110" y="-92" width="46" height="184" rx="16" fill="#142117"/><rect x="-156" y="-62" width="38" height="124" rx="14" fill="#31502c"/><rect x="-178" y="-15" width="22" height="30" rx="8" fill="#142117"/></g></svg></div><div class="pe">
+  <h1>/// TREINO RM</h1>
+  <p>Instale para abrir direto da tela do celular.</p>
+  <button class="bt" id="btInstalar" hidden>Instalar app</button>
+  <p class="dica" id="comoInstalar" hidden>Toque nos três pontinhos ⋮ do Chrome e depois em Instalar app ou Adicionar à tela inicial.</p>
+  <p class="dica" id="jaInstalado" hidden>✓ Instalado. Abra pelo ícone TREINO na tela do celular.</p>
+  <a class="bt s" id="btNavegador1" target="_blank" rel="noopener">Abrir no navegador</a>
+</div></div>
+
+<div class="tela" id="planoB"><div class="arte"><svg class="big" viewBox="0 0 512 512" aria-hidden="true"><g transform="translate(256 256) rotate(-32) scale(1)"><rect x="-70" y="-15" width="140" height="30" rx="6" fill="#142117"/><rect x="64" y="-92" width="46" height="184" rx="16" fill="#142117"/><rect x="118" y="-62" width="38" height="124" rx="14" fill="#31502c"/><rect x="156" y="-15" width="22" height="30" rx="8" fill="#142117"/><rect x="-110" y="-92" width="46" height="184" rx="16" fill="#142117"/><rect x="-156" y="-62" width="38" height="124" rx="14" fill="#31502c"/><rect x="-178" y="-15" width="22" height="30" rx="8" fill="#142117"/></g></svg></div><div class="pe">
+  <h2 id="tituloB">O TREINO não abriu aqui</h2>
+  <p id="textoB">O Google pode ter pedido para entrar de novo. Abra no navegador, entre com a sua conta e volte ao app.</p>
+  <a class="bt" id="btNavegador2" target="_blank" rel="noopener">Abrir no navegador</a>
+  <button class="bt s" id="btTentar">Tentar de novo</button>
+</div></div>
+
+<script>
+(function(){
+  const WEBAPP='https://script.google.com/macros/s/AKfycbwHVYVrqeMCo4HSkHpllLEqxZixBfOzjWF5w3lclySv_eaDRu6SsS_zgPP6bdJwtl52/exec';
+  const ESPERA=25000;
+  const $=id=>document.getElementById(id);
+  const mostrar=id=>['abrindo','instalar','planoB'].forEach(t=>$(t).classList.toggle('on',t===id));
+  const cor=c=>document.querySelector('meta[name=theme-color]').content=c;
+  $('btNavegador1').href=WEBAPP;$('btNavegador2').href=WEBAPP;
+  const instalado=matchMedia('(display-mode: standalone)').matches||matchMedia('(display-mode: fullscreen)').matches||navigator.standalone===true||new URLSearchParams(location.search).has('app');
+  if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
+
+  if(!instalado){
+    mostrar('instalar');
+    let pedido=null;
+    addEventListener('beforeinstallprompt',e=>{e.preventDefault();pedido=e;$('btInstalar').hidden=false;$('comoInstalar').hidden=true;});
+    addEventListener('appinstalled',()=>{$('btInstalar').hidden=true;$('comoInstalar').hidden=true;$('jaInstalado').hidden=false;});
+    setTimeout(()=>{if(!pedido&&$('jaInstalado').hidden)$('comoInstalar').hidden=false;},2500);
+    $('btInstalar').onclick=async()=>{if(!pedido)return;pedido.prompt();try{await pedido.userChoice;}catch(e){}pedido=null;$('btInstalar').hidden=true;};
+    return;
+  }
+
+  let pronto=false,timer=null;
+  const frame=$('treino');
+  function falhou(){
+    if(pronto)return;
+    const off=!navigator.onLine;
+    $('tituloB').textContent=off?'Sem internet':'O TREINO não abriu aqui';
+    $('textoB').textContent=off?'Para abrir o app é preciso ter sinal. Depois de aberto, ele guarda as séries mesmo se o sinal cair.':'O Google pode ter pedido para entrar de novo. Abra no navegador, entre com a sua conta e volte ao app.';
+    $('btNavegador2').hidden=off;mostrar('planoB');
+  }
+  function abrir(){
+    pronto=false;cor('#b9fa67');mostrar('abrindo');clearTimeout(timer);
+    if(!navigator.onLine){timer=setTimeout(falhou,600);return;}
+    frame.style.display='block';frame.src=WEBAPP+'?app=1&t='+Date.now();
+    timer=setTimeout(falhou,ESPERA);
+  }
+  // So aceita o aviso vindo do Google (pagina do Apps Script). Nenhum dado de treino passa por aqui.
+  addEventListener('message',e=>{
+    if(!/^https:\/\/[\w-]+\.googleusercontent\.com$/.test(e.origin))return;
+    if(e.data&&e.data.treino==='pronto'){pronto=true;clearTimeout(timer);cor('#0a100e');mostrar('');}
+  });
+  $('btTentar').onclick=abrir;
+  addEventListener('online',()=>{if(!pronto)abrir();});
+  abrir();
+})();
+</script>
+</body>
+</html>
