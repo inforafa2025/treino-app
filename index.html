@@ -10,7 +10,7 @@
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <style>
-  /* TREINO app 2.1.0 - casca instalavel. Nao guarda dados de treino: so abre o Web App. */
+  /* TREINO app 2.2.0 - casca instalavel. Nao guarda dados de treino: so abre o Web App. */
   :root{--verde:#b9fa67;--ink:#142117;--med:#3d5a2c}
   *{box-sizing:border-box}
   [hidden]{display:none!important}
@@ -61,6 +61,7 @@
   const $=id=>document.getElementById(id);
   const mostrar=id=>['abrindo','instalar','planoB'].forEach(t=>$(t).classList.toggle('on',t===id));
   const cor=c=>document.querySelector('meta[name=theme-color]').content=c;
+  const fundo=c=>{document.documentElement.style.background=c;document.body.style.background=c;};
   $('btNavegador1').href=WEBAPP;$('btNavegador2').href=WEBAPP;
   const instalado=matchMedia('(display-mode: standalone)').matches||matchMedia('(display-mode: fullscreen)').matches||navigator.standalone===true||new URLSearchParams(location.search).has('app');
   if('serviceWorker' in navigator)navigator.serviceWorker.register('sw.js').catch(()=>{});
@@ -85,7 +86,7 @@
     $('btNavegador2').hidden=off;mostrar('planoB');
   }
   function abrir(){
-    pronto=false;cor('#b9fa67');mostrar('abrindo');clearTimeout(timer);
+    pronto=false;cor('#b9fa67');fundo('');mostrar('abrindo');clearTimeout(timer);
     if(!navigator.onLine){timer=setTimeout(falhou,600);return;}
     frame.style.display='block';frame.src=WEBAPP+'?app=1&t='+Date.now();
     timer=setTimeout(falhou,ESPERA);
@@ -93,7 +94,7 @@
   // So aceita o aviso vindo do Google (pagina do Apps Script). Nenhum dado de treino passa por aqui.
   addEventListener('message',e=>{
     if(!/^https:\/\/[\w-]+\.googleusercontent\.com$/.test(e.origin))return;
-    if(e.data&&e.data.treino==='pronto'){pronto=true;clearTimeout(timer);cor('#0a100e');mostrar('');}
+    if(e.data&&e.data.treino==='pronto'){pronto=true;clearTimeout(timer);cor('#0a100e');fundo('#0a100e');mostrar('');}
   });
   $('btTentar').onclick=abrir;
   addEventListener('online',()=>{if(!pronto)abrir();});
