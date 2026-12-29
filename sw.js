@@ -1,5 +1,5 @@
-/* TREINO app 3.0.0 — guarda só a casca (página, ícones). O TREINO em si sempre vem do Google. */
-const CACHE='treino-app-3.0.0';
+/* TREINO app 3.0.1 — guarda só a casca (página, ícones). O TREINO em si sempre vem do Google. */
+const CACHE='treino-app-3.0.1';
 const ARQ=['./','./index.html','./manifest.webmanifest','./icon-192.png','./icon-512.png','./icon-maskable-512.png'];
 self.addEventListener('install',e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(ARQ)).then(()=>self.skipWaiting()));});
 // apaga só caches antigos da própria casca do TREINO (não mexe nos dos outros sistemas, que ficam no mesmo endereço)

@@ -5,12 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#b9fa67">
 <meta name="robots" content="noindex">
-<title>TREINO RM</title>
+<title>Meu Treino</title>
 <link rel="manifest" href="manifest.webmanifest">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-192.png">
 <style>
-  /* TREINO app 3.0.0 - casca instalavel. Nao guarda dados de treino: so abre o Web App. */
+  /* TREINO app 3.0.1 - casca instalavel. Nao guarda dados de treino: so abre o Web App. */
   :root{--verde:#b9fa67;--ink:#142117;--med:#3d5a2c}
   *{box-sizing:border-box}
   [hidden]{display:none!important}
@@ -34,21 +34,21 @@
 </style>
 </head>
 <body>
-<iframe id="treino" title="TREINO RM"></iframe>
+<iframe id="treino" title="Meu Treino"></iframe>
 
-<div class="tela" id="abrindo"><div class="arte"><svg class="big" viewBox="0 0 512 512" aria-hidden="true"><g transform="translate(256 256) rotate(-32) scale(1)"><rect x="-70" y="-15" width="140" height="30" rx="6" fill="#142117"/><rect x="64" y="-92" width="46" height="184" rx="16" fill="#142117"/><rect x="118" y="-62" width="38" height="124" rx="14" fill="#31502c"/><rect x="156" y="-15" width="22" height="30" rx="8" fill="#142117"/><rect x="-110" y="-92" width="46" height="184" rx="16" fill="#142117"/><rect x="-156" y="-62" width="38" height="124" rx="14" fill="#31502c"/><rect x="-178" y="-15" width="22" height="30" rx="8" fill="#142117"/></g></svg></div><div class="pe"><h1>/// TREINO RM</h1><p>Abrindo…</p><div class="barra"><b></b></div></div></div>
+<div class="tela" id="abrindo"><div class="arte"><svg class="big" viewBox="0 0 512 512" aria-hidden="true"><g transform="translate(256 256) rotate(-32) scale(1)"><rect x="-70" y="-15" width="140" height="30" rx="6" fill="#142117"/><rect x="64" y="-92" width="46" height="184" rx="16" fill="#142117"/><rect x="118" y="-62" width="38" height="124" rx="14" fill="#31502c"/><rect x="156" y="-15" width="22" height="30" rx="8" fill="#142117"/><rect x="-110" y="-92" width="46" height="184" rx="16" fill="#142117"/><rect x="-156" y="-62" width="38" height="124" rx="14" fill="#31502c"/><rect x="-178" y="-15" width="22" height="30" rx="8" fill="#142117"/></g></svg></div><div class="pe"><h1>/// MEU TREINO</h1><p>Abrindo…</p><div class="barra"><b></b></div></div></div>
 
 <div class="tela" id="instalar"><div class="arte"><svg class="big" viewBox="0 0 512 512" aria-hidden="true"><g transform="translate(256 256) rotate(-32) scale(1)"><rect x="-70" y="-15" width="140" height="30" rx="6" fill="#142117"/><rect x="64" y="-92" width="46" height="184" rx="16" fill="#142117"/><rect x="118" y="-62" width="38" height="124" rx="14" fill="#31502c"/><rect x="156" y="-15" width="22" height="30" rx="8" fill="#142117"/><rect x="-110" y="-92" width="46" height="184" rx="16" fill="#142117"/><rect x="-156" y="-62" width="38" height="124" rx="14" fill="#31502c"/><rect x="-178" y="-15" width="22" height="30" rx="8" fill="#142117"/></g></svg></div><div class="pe">
-  <h1>/// TREINO RM</h1>
+  <h1>/// MEU TREINO</h1>
   <p>Instale para abrir direto da tela do celular.</p>
   <button class="bt" id="btInstalar" hidden>Instalar app</button>
   <p class="dica" id="comoInstalar" hidden>Toque nos três pontinhos ⋮ do Chrome e depois em Instalar app ou Adicionar à tela inicial.</p>
-  <p class="dica" id="jaInstalado" hidden>✓ Instalado. Abra pelo ícone TREINO na tela do celular.</p>
+  <p class="dica" id="jaInstalado" hidden>✓ Instalado. Abra pelo ícone Meu Treino na tela do celular.</p>
   <a class="bt s" id="btNavegador1" target="_blank" rel="noopener">Abrir no navegador</a>
 </div></div>
 
 <div class="tela" id="planoB"><div class="arte"><svg class="big" viewBox="0 0 512 512" aria-hidden="true"><g transform="translate(256 256) rotate(-32) scale(1)"><rect x="-70" y="-15" width="140" height="30" rx="6" fill="#142117"/><rect x="64" y="-92" width="46" height="184" rx="16" fill="#142117"/><rect x="118" y="-62" width="38" height="124" rx="14" fill="#31502c"/><rect x="156" y="-15" width="22" height="30" rx="8" fill="#142117"/><rect x="-110" y="-92" width="46" height="184" rx="16" fill="#142117"/><rect x="-156" y="-62" width="38" height="124" rx="14" fill="#31502c"/><rect x="-178" y="-15" width="22" height="30" rx="8" fill="#142117"/></g></svg></div><div class="pe">
-  <h2 id="tituloB">O TREINO não abriu aqui</h2>
+  <h2 id="tituloB">O Meu Treino não abriu aqui</h2>
   <p id="textoB">O Google pode ter pedido para entrar de novo. Abra no navegador, entre com a sua conta e volte ao app.</p>
   <a class="bt" id="btNavegador2" target="_blank" rel="noopener">Abrir no navegador</a>
   <button class="bt s" id="btTentar">Tentar de novo</button>
@@ -81,7 +81,7 @@
   function falhou(){
     if(pronto)return;
     const off=!navigator.onLine;
-    $('tituloB').textContent=off?'Sem internet':'O TREINO não abriu aqui';
+    $('tituloB').textContent=off?'Sem internet':'O Meu Treino não abriu aqui';
     $('textoB').textContent=off?'Para abrir o app é preciso ter sinal. Depois de aberto, ele guarda as séries mesmo se o sinal cair.':'O Google pode ter pedido para entrar de novo. Abra no navegador, entre com a sua conta e volte ao app.';
     $('btNavegador2').hidden=off;mostrar('planoB');
   }

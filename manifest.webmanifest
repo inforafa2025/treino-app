@@ -1,6 +1,6 @@
 {
-  "name": "TREINO RM",
-  "short_name": "TREINO",
+  "name": "Meu Treino",
+  "short_name": "Meu Treino",
   "description": "Treinos do Rafael na academia",
   "id": "./",
   "start_url": "./?app=1",
